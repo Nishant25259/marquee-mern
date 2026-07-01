@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-grid">
+        <header class="topbar">
+            <div class="brand">
+                <div class="logo-circle">Z</div>
+                <div>
+                    <h1>Zenith</h1>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <div class="search-box">
+                    <input type="search" placeholder="Search anything...">
+                </div>
+                <div class="buttons">
+                    <button class="primary-btn">New Order</button>
+                    <button class="icon-btn">🔔</button>
+                    <button class="icon-btn">💬</button>
+                    <button class="avatar">AS</button>
+                </div>
+            </div>
+            </header>
+        <aside class="sidebar">
+            <div class="search-sidebar">
+                <input type="search" placeholder="Search">
+            </div>
+            <div class="nav-group">
+                <span>Overview</span>
+                <a href="#">Dashboard</a>
+                <a href="#">Analytics</a>
+                <a href="#">eCommerce</a>
+                <a href="#">CRM</a>
+                <a href="#">SaaS</a>
+                <a href="#">Charts</a>
+            </div>
+            <div class="nav-group">
+                <span>Commerce</span>
+                <a href="#">Orders</a>
+                <a href="#">Products</a>
+                <a href="#">Customers</a>
+                <a href="#">Invoices</a>
+            </div>
+            <div class="nav-group">
+                <span>Apps</span>
+                <a href="#">Mail</a>
+                <a href="#">Chat</a>
+                <a href="#">Files</a>
+                <a href="#">Kanban</a>
+                <a href="#">Calendar</a>
+                <a href="#">Wizard</a>
+            </div>
+        </aside>
+
+        <div class="main-area">
+            <div class="topbar-left">
+                    <h2>Dashboard</h2>
+                    <p>Welcome back, Algars. Here's what's happening with your business today.</p>
+            </div>
+
+            <section class="stats-cards">
+                <article class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div>
+                        <p>Total Revenue</p>
+                        <h3>$48,295</h3>
+                    </div>
+                    <span class="badge positive">+12.5%</span>
+                    <div class="sparkline"></div>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div>
+                        <p>Active Users</p>
+                        <h3>2,847</h3>
+                    </div>
+                    <span class="badge positive">+8.2%</span>
+                    <div class="sparkline"></div>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-icon">🛒</div>
+                    <div>
+                        <p>Total Orders</p>
+                        <h3>1,432</h3>
+                    </div>
+                    <span class="badge negative">-3.1%</span>
+                    <div class="sparkline"></div>
+                </article>
+                <article class="stat-card">
+                    <div class="stat-icon">👁️</div>
+                    <div>
+                        <p>Page Views</p>
+                        <h3>284K</h3>
+                    </div>
+                    <span class="badge positive">+24.7%</span>
+                    <div class="sparkline"></div>
+                </article>
+            </section>
+
+            <section class="overview-grid">
+                <div class="overview-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Overview</h3>
+                            <p>Monthly performance for the current year</p>
+                        </div>
+                        <div class="toggle-group">
+                            <button class="toggle active">Revenue</button>
+                            <button class="toggle">Orders</button>
+                            <button class="toggle">Profit</button>
+                        </div>
+                    </div>
+                    <div class="chart-area">Revenue Chart</div>
+                </div>
+
+                <div class="side-panels">
+                    <div class="panel traffic-panel">
+                        <div class="panel-header">
+                            <div>
+                                <h3>Traffic Sources</h3>
+                                <p>Where your visitors come from</p>
+                            </div>
+                        </div>
+                        <div class="traffic-chart">284K Visits</div>
+                        <ul class="traffic-list">
+                            <li><span class="dot red"></span>Direct <strong>35%</strong></li>
+                            <li><span class="dot green"></span>Organic <strong>28%</strong></li>
+                            <li><span class="dot blue"></span>Referral <strong>22%</strong></li>
+                            <li><span class="dot yellow"></span>Social <strong>15%</strong></li>
+                        </ul>
+                    </div>
+                    <div class="panel goals-panel">
+                        <div class="panel-header">
+                            <div>
+                                <h3>Monthly Goals</h3>
+                                <p>Track progress toward targets</p>
+                            </div>
+                        </div>
+                        <div class="goal-item">
+                            <span>Monthly Revenue</span>
+                            <strong>88%</strong>
+                            <div class="progress-bar"><span style="width: 88%"></span></div>
+                        </div>
+                        <div class="goal-item">
+                            <span>New Customers</span>
+                            <strong>75%</strong>
+                            <div class="progress-bar"><span style="width: 75%"></span></div>
+                        </div>
+                        <div class="goal-item">
+                            <span>Retention</span>
+                            <strong>82%</strong>
+                            <div class="progress-bar"><span style="width: 82%"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
